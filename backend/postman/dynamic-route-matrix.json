@@ -1,0 +1,924 @@
+[
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 21,
+    "method": "GET",
+    "path": "/dashboard",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/dashboard",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 24,
+    "method": "GET",
+    "path": "/analytics/detailed",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/analytics/detailed",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 27,
+    "method": "GET",
+    "path": "/vendors",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/vendors",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 30,
+    "method": "PATCH",
+    "path": "/vendors/:id/approve",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/vendors/:id/approve",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 33,
+    "method": "PATCH",
+    "path": "/vendors/:id/reject",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/vendors/:id/reject",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 36,
+    "method": "PATCH",
+    "path": "/vendors/:id/review",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/vendors/:id/review",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 39,
+    "method": "PATCH",
+    "path": "/vendors/:id/suspend",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/vendors/:id/suspend",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 42,
+    "method": "PATCH",
+    "path": "/vendors/:id/block",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/vendors/:id/block",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 45,
+    "method": "GET",
+    "path": "/orders",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/orders",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 48,
+    "method": "GET",
+    "path": "/users",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/users",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 51,
+    "method": "GET",
+    "path": "/logs",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/logs",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 54,
+    "method": "GET",
+    "path": "/products",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/products",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 57,
+    "method": "PATCH",
+    "path": "/products/:id/approve",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/products/:id/approve",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 60,
+    "method": "PATCH",
+    "path": "/products/:id/reject",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/products/:id/reject",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 63,
+    "method": "PATCH",
+    "path": "/products/:id/moderate",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/products/:id/moderate",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 66,
+    "method": "PATCH",
+    "path": "/shipments/:shipmentId/status",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/shipments/:shipmentId/status",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 69,
+    "method": "POST",
+    "path": "/commissions",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/commissions",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 72,
+    "method": "POST",
+    "path": "/vendors/:id/payout",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/vendors/:id/payout",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 75,
+    "method": "PATCH",
+    "path": "/refunds/:refundId/moderate",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/refunds/:refundId/moderate",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 78,
+    "method": "GET",
+    "path": "/refunds",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/refunds",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 81,
+    "method": "GET",
+    "path": "/settlements",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/settlements",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 84,
+    "method": "GET",
+    "path": "/vendors/:id/settlement-report",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/vendors/:id/settlement-report",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 87,
+    "method": "POST",
+    "path": "/refunds/:refundId/sync",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/refunds/:refundId/sync",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 90,
+    "method": "POST",
+    "path": "/ranking/recompute",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/ranking/recompute",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 93,
+    "method": "POST",
+    "path": "/shipments/:id/override",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/shipments/:id/override",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "admin\\admin.routes.js",
+    "line": 96,
+    "method": "POST",
+    "path": "/refunds/:id/override",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/refunds/:id/override",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 11,
+    "method": "POST",
+    "path": "/track/:id/impression",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/ads/track/:id/impression",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 14,
+    "method": "POST",
+    "path": "/track/:id/click",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/ads/track/:id/click",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 19,
+    "method": "POST",
+    "path": "/campaigns",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/ads/campaigns",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 22,
+    "method": "GET",
+    "path": "/campaigns",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/ads/campaigns",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 25,
+    "method": "GET",
+    "path": "/campaigns/:id",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/ads/campaigns/:id",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 28,
+    "method": "PUT",
+    "path": "/campaigns/:id",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/ads/campaigns/:id",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 31,
+    "method": "PATCH",
+    "path": "/campaigns/:id/pause",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/ads/campaigns/:id/pause",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 34,
+    "method": "PATCH",
+    "path": "/campaigns/:id/end",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/ads/campaigns/:id/end",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 39,
+    "method": "GET",
+    "path": "/admin/campaigns",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/ads/admin/campaigns",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 42,
+    "method": "PATCH",
+    "path": "/admin/campaigns/:id/activate",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/ads/admin/campaigns/:id/activate",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ads\\ads.routes.js",
+    "line": 45,
+    "method": "PATCH",
+    "path": "/admin/campaigns/:id/reject",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/ads/admin/campaigns/:id/reject",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "categories\\category.routes.js",
+    "line": 14,
+    "method": "GET",
+    "path": "/",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/categories",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "categories\\category.routes.js",
+    "line": 15,
+    "method": "GET",
+    "path": "/tree",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/categories/tree",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "categories\\category.routes.js",
+    "line": 16,
+    "method": "GET",
+    "path": "/:id",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/categories/:id",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ranking\\ranking.routes.js",
+    "line": 10,
+    "method": "POST",
+    "path": "/recompute",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/ranking/recompute",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ranking\\ranking.routes.js",
+    "line": 11,
+    "method": "POST",
+    "path": "/products/:id/recompute",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/ranking/products/:id/recompute",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ranking\\ranking.routes.js",
+    "line": 12,
+    "method": "GET",
+    "path": "/products/:id",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/ranking/products/:id",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ranking\\ranking.routes.js",
+    "line": 13,
+    "method": "GET",
+    "path": "/leaderboard",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/ranking/leaderboard",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "ranking\\ranking.routes.js",
+    "line": 14,
+    "method": "GET",
+    "path": "/config",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/admin/ranking/config",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 11,
+    "method": "GET",
+    "path": "/plans",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/subscriptions/plans",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 16,
+    "method": "GET",
+    "path": "/my",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/subscriptions/my",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 19,
+    "method": "POST",
+    "path": "/subscribe",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/subscriptions/subscribe",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 22,
+    "method": "DELETE",
+    "path": "/cancel",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/subscriptions/cancel",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 27,
+    "method": "GET",
+    "path": "/admin",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/subscriptions/admin",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 30,
+    "method": "GET",
+    "path": "/admin/plans",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/subscriptions/admin/plans",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 33,
+    "method": "POST",
+    "path": "/admin/plans",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/subscriptions/admin/plans",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 36,
+    "method": "POST",
+    "path": "/admin/assign",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/subscriptions/admin/assign",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "subscriptions\\subscription.routes.js",
+    "line": 39,
+    "method": "PUT",
+    "path": "/admin/plans/:name",
+    "isSecured": true,
+    "roles": [
+      "admin"
+    ],
+    "fullApiPath": "/api/subscriptions/admin/plans/:name",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "support\\support.routes.js",
+    "line": 9,
+    "method": "POST",
+    "path": "/tickets",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/support/tickets",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "support\\support.routes.js",
+    "line": 10,
+    "method": "GET",
+    "path": "/tickets",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/support/tickets",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "support\\support.routes.js",
+    "line": 11,
+    "method": "GET",
+    "path": "/tickets/:id",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/support/tickets/:id",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "support\\support.routes.js",
+    "line": 12,
+    "method": "POST",
+    "path": "/tickets/:id/messages",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/support/tickets/:id/messages",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "support\\support.routes.js",
+    "line": 13,
+    "method": "PATCH",
+    "path": "/tickets/:id/status",
+    "isSecured": true,
+    "roles": [],
+    "fullApiPath": "/api/support/tickets/:id/status",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 30,
+    "method": "GET",
+    "path": "/orders/export-csv",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/orders/export-csv",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 39,
+    "method": "POST",
+    "path": "/orders/:id/confirm",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/orders/:id/confirm",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 40,
+    "method": "POST",
+    "path": "/orders/:id/pack",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/orders/:id/pack",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 75,
+    "method": "GET",
+    "path": "/shipments",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/shipments",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 78,
+    "method": "GET",
+    "path": "/profile",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/profile",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 81,
+    "method": "POST",
+    "path": "/products/bulk-upload",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/products/bulk-upload",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 84,
+    "method": "GET",
+    "path": "/inventory/reservations",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/inventory/reservations",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 88,
+    "method": "PUT",
+    "path": "/profile",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/profile",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 91,
+    "method": "GET",
+    "path": "/login-history",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/login-history",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 94,
+    "method": "GET",
+    "path": "/sessions",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/sessions",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 97,
+    "method": "DELETE",
+    "path": "/sessions/:id",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/sessions/:id",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 100,
+    "method": "GET",
+    "path": "/analytics/sales",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/analytics/sales",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 101,
+    "method": "GET",
+    "path": "/analytics/financial-report",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/analytics/financial-report",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 102,
+    "method": "GET",
+    "path": "/analytics/customers",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/analytics/customers",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 105,
+    "method": "GET",
+    "path": "/flash-sales",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/flash-sales",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 106,
+    "method": "POST",
+    "path": "/flash-sales",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/flash-sales",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 107,
+    "method": "PUT",
+    "path": "/flash-sales/:id",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/flash-sales/:id",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "vendors\\vendor.routes.js",
+    "line": 108,
+    "method": "PATCH",
+    "path": "/flash-sales/:id/cancel",
+    "isSecured": true,
+    "roles": [
+      "vendor"
+    ],
+    "fullApiPath": "/api/vendor/flash-sales/:id/cancel",
+    "isVerifiedAtRuntime": false
+  },
+  {
+    "file": "routes/index.js",
+    "line": 79,
+    "method": "GET",
+    "path": "/health",
+    "fullApiPath": "/api/health",
+    "isSecured": false,
+    "roles": [],
+    "isVerifiedAtRuntime": true
+  },
+  {
+    "file": "app.js",
+    "line": 60,
+    "method": "POST",
+    "path": "/api/webhooks/razorpay",
+    "fullApiPath": "/api/webhooks/razorpay",
+    "isSecured": false,
+    "roles": [],
+    "isVerifiedAtRuntime": true
+  }
+]
