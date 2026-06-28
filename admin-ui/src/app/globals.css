@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F3F4F6;
+  --foreground: #1C1C1E;
+}
+
+@theme {
+  --color-primary-dark: #3C006B;
+  --color-primary: #5C0099;
+  --color-accent: #FF3A44;
+  --color-success: #0C831F;
+  --color-neutral-dark: #1C1C1E;
+  --color-neutral-light: #F3F4F6;
+  --color-white: #FFFFFF;
+
+  --font-sans: var(--font-geist-sans), sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+body {
+  background-color: #F3F4F6;
+  color: #1C1C1E;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}

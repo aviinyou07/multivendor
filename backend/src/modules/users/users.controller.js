@@ -79,6 +79,28 @@ const UsersController = {
       return next(error);
     }
   },
+
+  deleteUserById: async (req, res, next) => {
+    try {
+      const user = await UsersQueries.findUserById(req.user.id);
+      if (!user) {
+        throw new ApiError(404, 'User not found.');
+      }
+
+      await UsersQueries.deleteUserById(req.user.id);
+
+      return res.status(200).json(
+        responseHelper.success('User deleted successfully.')
+      );
+    } catch (error) {
+      return next(error);
+    }
+  },
 };
+
+
+
+
+
 
 module.exports = UsersController;

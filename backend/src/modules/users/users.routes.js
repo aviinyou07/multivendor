@@ -29,4 +29,12 @@ router.patch(
   UsersController.updatePassword
 );
 
+
+router.delete(
+  '/profile',
+  UsersController.deleteProfile
+);
+
+
+
 module.exports = router;

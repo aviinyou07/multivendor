@@ -44,4 +44,10 @@ const UsersQueries = {
   },
 };
 
+
+  deleteUserById: async (userId) => {
+    const [rows] = await pool.query('DELETE FROM users WHERE id = ?', [userId]);
+    return rows.affectedRows > 0;
+  }
+  
 module.exports = UsersQueries;
